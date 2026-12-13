@@ -13,6 +13,14 @@ $(document).ready(function() {
       image: "assets/img/work-f100.jpg"
     },
     {
+      id: 4,
+      title: "GapLens",
+      category: "Web App / Research Tool",
+      description: "sebuah alat yang mendeteksi research gap penelitian anda",
+      url: "https://gaplens.fly.dev",
+      image: "assets/img/1000395995.png"
+    },
+    {
       id: 2,
       title: "Metiew & Smith",
       category: "Webdesign",
