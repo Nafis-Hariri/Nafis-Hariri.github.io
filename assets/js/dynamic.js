@@ -13,7 +13,7 @@ $(document).ready(function() {
       image: "assets/img/work-f100.jpg"
     },
     {
-      id: 4,
+      id: 2,
       title: "GapLens",
       category: "Web App / Research Tool",
       description: "sebuah alat yang mendeteksi research gap penelitian anda",
@@ -21,7 +21,7 @@ $(document).ready(function() {
       image: "assets/img/1000395995.png"
     },
     {
-      id: 2,
+      id: 3,
       title: "Metiew & Smith",
       category: "Webdesign",
       description: "Lorem ipsum dolor sit amet, consectetur adipisicing elit sed do.",
@@ -29,7 +29,7 @@ $(document).ready(function() {
       image: "assets/img/work-metiew-smith.jpg"
     },
     {
-      id: 3,
+      id: 4,
       title: "Alex Nowak",
       category: "UI/UX Design",
       description: "Lorem ipsum dolor sit amet, consectetur adipisicing elit sed do.",
